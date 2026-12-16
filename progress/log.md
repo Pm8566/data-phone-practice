@@ -32,3 +32,4 @@
 - 2026-12-08 20:36 | Q10 | WRONG | 1896 min | `SELECT serial, value_gbp FROM assets SORT BY value_gbp DESC;`
 - 2026-12-08 20:37 | Q10 | CORRECT | 1897 min | `SELECT serial, value_gbp FROM assets ORDER BY value_gbp DESC;`
 - 2026-12-09 19:59 | Q9 | CORRECT | 419 min | `SELECT * FROM assets WHERE received_date = '2026-09-10';`
+- 2026-12-16 13:04 | Q10 | WRONG | 8644 min | `SELECT serial, value_gbp FROM assets SORT BY value_gbp DESC;`

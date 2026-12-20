@@ -1,0 +1,791 @@
+[
+  {
+    "id": 1,
+    "level": 1,
+    "question": "Print exactly this: Hello, ITAD",
+    "hint": "print('...') shows text. Copy the capitals and comma exactly.",
+    "ordered": false,
+    "check": "stdout",
+    "fingerprint": "986ee214c374c2c7adef5405bb09db159a70733fafc8ccdae322e3b8e11a4bf2"
+  },
+  {
+    "id": 2,
+    "level": 1,
+    "question": "Work out 1500 divided by 4 and put it in answer.",
+    "hint": "Divide with /. Then answer = ...",
+    "ordered": false,
+    "fingerprint": "ba9aee356b0ee01031b3af718012a11dd402ce710be4619f0b0236908c118d77"
+  },
+  {
+    "id": 3,
+    "level": 1,
+    "question": "A job has 40 laptops and 25 desktops. Make variables laptops and desktops, then put the total in answer.",
+    "hint": "laptops = 40 on one line, desktops = 25 on the next, then answer = laptops + desktops.",
+    "ordered": false,
+    "fingerprint": "5d8ee50cb72821e8288d96de7835f7672f5f77706e9efd3a2fac8fccdb986637"
+  },
+  {
+    "id": 4,
+    "level": 1,
+    "question": "Join the text 'SN' and the text '1001' together and put it in answer.",
+    "hint": "+ joins two pieces of text: 'a' + 'b'.",
+    "ordered": false,
+    "fingerprint": "1e8be0feb39db171d95711e8415ea97db3f3137d7e9ffa8889a918a9e0017091"
+  },
+  {
+    "id": 5,
+    "level": 1,
+    "question": "A job has 1500 drives and 1236 are erased. Put how many are left in answer.",
+    "hint": "Subtract with -.",
+    "ordered": false,
+    "fingerprint": "445d838f2ae9d7b6914f4416a0143b8e7946e7e2ee6c2e7f3c15e991501ad697"
+  },
+  {
+    "id": 6,
+    "level": 1,
+    "question": "serial is 'sn1001' (already set up). Put it in CAPITALS in answer.",
+    "hint": "Text has a .upper() method: serial.upper()",
+    "ordered": false,
+    "setup": "serial = 'sn1001'\n",
+    "fingerprint": "1e8be0feb39db171d95711e8415ea97db3f3137d7e9ffa8889a918a9e0017091"
+  },
+  {
+    "id": 7,
+    "level": 1,
+    "question": "How many characters are in the text 'Awaiting erasure'? Put the number in answer.",
+    "hint": "len(text) counts characters (spaces too).",
+    "ordered": false,
+    "fingerprint": "f0d0e023f9b1a4da91c19ac15cf2ea71427f0e4a8cf70397527d67c360d80af7"
+  },
+  {
+    "id": 8,
+    "level": 1,
+    "question": "brand is 'Dell' and count is 2. Use an f-string to make the text 'Dell: 2' and put it in answer.",
+    "hint": "f'{brand}: {count}' puts variables inside text.",
+    "ordered": false,
+    "setup": "brand = 'Dell'\ncount = 2\n",
+    "fingerprint": "649b1a0fd1eb2d002afab8b1a7e75d424cd9392a2685d7d81c929391dce238a6"
+  },
+  {
+    "id": 9,
+    "level": 1,
+    "question": "1500 drives are packed 64 to a box. How many FULL boxes is that? Put it in answer.",
+    "hint": "// divides and throws away the remainder (whole boxes only).",
+    "ordered": false,
+    "fingerprint": "2dbe74fef49e2e8390183a9bc0e94501bb4a3486e9dfec32a7b685e86acefbab"
+  },
+  {
+    "id": 10,
+    "level": 1,
+    "question": "Same 1500 drives, 64 to a box. How many drives are left over after the full boxes? Put it in answer.",
+    "hint": "% gives the remainder after dividing.",
+    "ordered": false,
+    "fingerprint": "66e7ff50b3d423ac1608a1c537613e5b87b1f516283b7bb49c91cd6af1bb412f"
+  },
+  {
+    "id": 11,
+    "level": 2,
+    "question": "Make a list called brands holding 'Dell', 'HP' and 'Lenovo' in that order, and put it in answer.",
+    "hint": "Lists use square brackets with commas: ['a', 'b'].",
+    "ordered": true,
+    "fingerprint": "da578951a6151009e4e312a129eeb49b83cf0e3d133097803edcf288ae0cb1cb"
+  },
+  {
+    "id": 12,
+    "level": 2,
+    "question": "Put the FIRST serial in the serials list into answer.",
+    "hint": "Counting starts at 0, so the first item is serials[0].",
+    "ordered": false,
+    "setup": "serials = ['SN1001', 'SN1002', 'SN1003', 'SN1004', 'SN1005', 'SN1006', 'SN1007', 'SN1008']\n",
+    "fingerprint": "1e8be0feb39db171d95711e8415ea97db3f3137d7e9ffa8889a918a9e0017091"
+  },
+  {
+    "id": 13,
+    "level": 2,
+    "question": "Put the LAST serial in the serials list into answer.",
+    "hint": "A negative number counts from the end: [-1] is the last one.",
+    "ordered": false,
+    "setup": "serials = ['SN1001', 'SN1002', 'SN1003', 'SN1004', 'SN1005', 'SN1006', 'SN1007', 'SN1008']\n",
+    "fingerprint": "40b60a8249f096d184bd5ea80b848efc6dfd25b94a599a9d9dcd21d93e09aacc"
+  },
+  {
+    "id": 14,
+    "level": 2,
+    "question": "How many items are in the values list? Put the number in answer.",
+    "hint": "len() works on lists too.",
+    "ordered": false,
+    "setup": "values = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "a8f2ecf6c811b67c050190173c8b89ce2c99b7993d29235ff3bf656b6a2c505e"
+  },
+  {
+    "id": 15,
+    "level": 2,
+    "question": "Add up everything in the values list and put the total in answer.",
+    "hint": "sum(list) adds up a list of numbers.",
+    "ordered": false,
+    "setup": "values = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "ffdfe1a1af40cb05bd304d3b75c8debc7da83a907f8d11b565f8d20a37bca11d"
+  },
+  {
+    "id": 16,
+    "level": 2,
+    "question": "Put the biggest number in the values list into answer.",
+    "hint": "max(list).",
+    "ordered": false,
+    "setup": "values = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "05669e290f548098adb09959bbe0e1153a7a8793f2696400162cce1c2a7db73d"
+  },
+  {
+    "id": 17,
+    "level": 2,
+    "question": "Put the values list sorted from highest to lowest into answer.",
+    "hint": "sorted(list, reverse=True).",
+    "ordered": true,
+    "setup": "values = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "2bd9e9e2d5d50e612f920fda678da7246ccc9508559102f2b6864f1738aa6d62"
+  },
+  {
+    "id": 18,
+    "level": 2,
+    "question": "Put the first 3 items of the values list into answer.",
+    "hint": "Slicing: list[:3] means 'from the start up to (not including) 3'.",
+    "ordered": true,
+    "setup": "values = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "61ca35305d86a756e7d0ff4df6d2659c69a5a894da1df1c7b58c5d16fc117023"
+  },
+  {
+    "id": 19,
+    "level": 2,
+    "question": "Add 'Apple' to the end of the brands list, then put the whole list in answer.",
+    "hint": "brands.append('Apple') adds one item to the end.",
+    "ordered": true,
+    "setup": "brands = ['Dell', 'HP', 'Lenovo']\n",
+    "fingerprint": "0bfe5b2881f8895c5ddd975373fff8a0c0e8e676be83a6b889180d19f74b9001"
+  },
+  {
+    "id": 20,
+    "level": 2,
+    "question": "Is 'HP' in the brands list? Put True or False in answer (let Python work it out).",
+    "hint": "'HP' in brands gives True or False.",
+    "ordered": false,
+    "setup": "brands = ['Dell', 'HP', 'Lenovo']\n",
+    "fingerprint": "1c28f2eb0958c3d15db1f0f0e7f2b8998ca2b8f67ab426a1fbb3d561fe76fad9"
+  },
+  {
+    "id": 21,
+    "level": 3,
+    "question": "asset is a dictionary (already set up). Put its brand into answer.",
+    "hint": "Look up a key with square brackets: asset['brand'].",
+    "ordered": false,
+    "setup": "asset = {'serial': 'SN1001', 'brand': 'Dell', 'value': 120}\n",
+    "fingerprint": "3030d29648af00d0525e34ed833af67d6e198f58f7d4308ab76c9bae811002cb"
+  },
+  {
+    "id": 22,
+    "level": 3,
+    "question": "Add a new key 'status' with the value 'Erased' to asset, then put asset in answer.",
+    "hint": "asset['status'] = 'Erased' adds a key.",
+    "ordered": false,
+    "setup": "asset = {'serial': 'SN1001', 'brand': 'Dell', 'value': 120}\n",
+    "fingerprint": "010759ef42aa157651eac67fee6338d028b050e50b246d3b00b696cca006df5c"
+  },
+  {
+    "id": 23,
+    "level": 3,
+    "question": "Use a for loop to make a list of the values over 100 (in their original order). Put it in answer.",
+    "hint": "Start with big = [], loop: for v in values:, and inside use if v > 100: big.append(v).",
+    "ordered": true,
+    "setup": "values = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "bb88e325fb6ab9fc776c8ca3fcc45ecddf7e473041ef7ce481f93c827aa05198"
+  },
+  {
+    "id": 24,
+    "level": 3,
+    "question": "Use a for loop and a counter to count how many values are under 100. Put the count in answer.",
+    "hint": "count = 0 before the loop, then count = count + 1 inside an if.",
+    "ordered": false,
+    "setup": "values = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "46b1884167c4edd308bcf0c04163dd02d05c9742b35e86b57b5f7ed1b82f3850"
+  },
+  {
+    "id": 25,
+    "level": 3,
+    "question": "value is 95. Put 'High' in answer if value is 100 or more, otherwise 'Low'. Use if and else.",
+    "hint": "if value >= 100: then else: on its own line. Indent the lines underneath.",
+    "ordered": false,
+    "setup": "value = 95\n",
+    "fingerprint": "c2b5a73b8a0a2e8c3deddc609a13a05d20d8ac4e50ac390beb3c3995fe45d521"
+  },
+  {
+    "id": 26,
+    "level": 3,
+    "question": "Make a list with a band for each value, in order: 'High' if 150 or more, 'Mid' if 70 or more, otherwise 'Low'. Put it in answer.",
+    "hint": "Loop over values; inside use if / elif / else and append the band.",
+    "ordered": true,
+    "setup": "values = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "8ae12467f77b15c16ff07bb1aa539f41991b51d9ef0c091c7cf6664a80067613"
+  },
+  {
+    "id": 27,
+    "level": 3,
+    "question": "Count how many times each status appears in statuses. Put a dictionary like {'Erased': 3, ...} in answer.",
+    "hint": "counts = {}. In the loop: counts[s] = counts.get(s, 0) + 1.",
+    "ordered": false,
+    "setup": "statuses = ['Erased', 'Awaiting erasure', 'Recycled', 'Erased', 'Awaiting erasure', 'Resold', 'Erased', 'Resold']\n",
+    "fingerprint": "12923f757d16ab4f26c44b74d137f5d82b631a39dba3aee55eb600e842a18f1c"
+  },
+  {
+    "id": 28,
+    "level": 3,
+    "question": "Get the price of 'Server' from prices, or 0 if it isn't there (without an error). Put it in answer.",
+    "hint": "prices.get('Server', 0) returns 0 when the key is missing.",
+    "ordered": false,
+    "setup": "prices = {'Laptop': 120, 'Phone': 70}\n",
+    "fingerprint": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97"
+  },
+  {
+    "id": 29,
+    "level": 3,
+    "question": "Loop over prices and make a list of the item types that cost more than 100. Put it in answer.",
+    "hint": "for item, price in prices.items(): gives each key and value.",
+    "ordered": false,
+    "setup": "prices = {'Laptop': 120, 'Phone': 70, 'Server': 300, 'Desktop': 60}\n",
+    "fingerprint": "b6ae20e8c3158cdb93ff107ca664986f2877080f0de4a867b1fa731877d769ad"
+  },
+  {
+    "id": 30,
+    "level": 3,
+    "question": "1500 drives, 400 erased per day. Use a while loop to count how many days it takes to erase them all. Put the days in answer.",
+    "hint": "days = 0, then while drives > 0: take 400 off and add 1 to days.",
+    "ordered": false,
+    "fingerprint": "46b1884167c4edd308bcf0c04163dd02d05c9742b35e86b57b5f7ed1b82f3850"
+  },
+  {
+    "id": 31,
+    "level": 3,
+    "question": "Make a list of the job numbers 101 to 106 (including 106) using range. Put it in answer.",
+    "hint": "range(101, 107) stops BEFORE 107. Wrap it in list().",
+    "ordered": true,
+    "fingerprint": "0c242d9b0481a6628ad84d3158699df44e23fa3ef4846600fd5c13d27de87cc9"
+  },
+  {
+    "id": 32,
+    "level": 3,
+    "question": "Use zip to make a dictionary of serial -> value from the serials and values lists. Put it in answer.",
+    "hint": "dict(zip(list1, list2)) pairs them up.",
+    "ordered": false,
+    "setup": "serials = ['SN1001', 'SN1002', 'SN1003', 'SN1004', 'SN1005', 'SN1006', 'SN1007', 'SN1008']\nvalues = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "70bc7b4c79f55f03d37d89c0a9fe6f23bffb90e4cd5024571fa88d7a6ea1b488"
+  },
+  {
+    "id": 33,
+    "level": 4,
+    "question": "Write a function vat(price) that returns the price with 20% VAT added. Put vat(150) in answer.",
+    "hint": "def vat(price): then on the next line, indented: return price * 1.2",
+    "ordered": false,
+    "fingerprint": "3eb7381879d467cec45f173a3d8abe4bbb3f5a62278e04dac82ff69d072e06cb"
+  },
+  {
+    "id": 34,
+    "level": 4,
+    "question": "Write boxes(drives, per_box=64) that returns how many FULL boxes the drives fill. Put boxes(1500) in answer.",
+    "hint": "per_box=64 is a default: used when you don't pass a second number. Use //.",
+    "ordered": false,
+    "fingerprint": "2dbe74fef49e2e8390183a9bc0e94501bb4a3486e9dfec32a7b685e86acefbab"
+  },
+  {
+    "id": 35,
+    "level": 4,
+    "question": "Use a list comprehension to double every number in values. Put the new list in answer.",
+    "hint": "[v * 2 for v in values] builds a list in one line.",
+    "ordered": true,
+    "setup": "values = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "298cfbec8f94c3f3709a9229ad6777fe15a3770eb16b7d95ae0a33312ea07b6a"
+  },
+  {
+    "id": 36,
+    "level": 4,
+    "question": "Use a list comprehension with an if to keep only the values over 100. Put it in answer.",
+    "hint": "[v for v in values if v > 100]",
+    "ordered": true,
+    "setup": "values = [120, 95, 0, 180, 300, 150, 70, 60]\n",
+    "fingerprint": "bb88e325fb6ab9fc776c8ca3fcc45ecddf7e473041ef7ce481f93c827aa05198"
+  },
+  {
+    "id": 37,
+    "level": 4,
+    "question": "line is 'SN1001,Laptop,Dell'. Split it at the commas into a list. Put the list in answer.",
+    "hint": "line.split(',') splits text into a list.",
+    "ordered": true,
+    "setup": "line = 'SN1001,Laptop,Dell'\n",
+    "fingerprint": "0f49edd7140685c275461d44d9d7388015fec72b6921f646244c587f01dfe29b"
+  },
+  {
+    "id": 38,
+    "level": 4,
+    "question": "messy is '  Dell  '. Remove the spaces at both ends and make it lower case. Put it in answer.",
+    "hint": ".strip() removes outside spaces; .lower() makes lower case. You can chain them.",
+    "ordered": false,
+    "setup": "messy = '  Dell  '\n",
+    "fingerprint": "8ca6ba83d1486ab0fa7a132274766c822d8908addd4a4ba4cbaa5dc9ce67d4c9"
+  },
+  {
+    "id": 39,
+    "level": 4,
+    "question": "status is 'Awaiting erasure'. Replace 'Awaiting erasure' with 'Pending'. Put it in answer.",
+    "hint": "text.replace('old', 'new').",
+    "ordered": false,
+    "setup": "status = 'Awaiting erasure'\n",
+    "fingerprint": "5c068d0386f54ee661bd02f87af8198cc0e2ab51946c5f6b8049965b7979a595"
+  },
+  {
+    "id": 40,
+    "level": 4,
+    "question": "Keep only the codes that start with 'SN' (a typo has crept in). Put the list in answer.",
+    "hint": "code.startswith('SN') is True or False. Use it in a comprehension.",
+    "ordered": true,
+    "setup": "codes = ['SN1001', 'XX1002', 'SN1003', 'sn1004']\n",
+    "fingerprint": "1c845c949dd208b43b76f180e2c875e42903e53c6cd41035650999ce17bec4a5"
+  },
+  {
+    "id": 41,
+    "level": 4,
+    "question": "Join the brands list into one piece of text: 'Dell, HP, Lenovo'. Put it in answer.",
+    "hint": "', '.join(brands) puts ', ' between each item.",
+    "ordered": false,
+    "setup": "brands = ['Dell', 'HP', 'Lenovo']\n",
+    "fingerprint": "d0e423a1a28591f4108a43ca9a81647b52918c6d9827a1e245da085a773ad836"
+  },
+  {
+    "id": 42,
+    "level": 4,
+    "question": "items is a list of (serial, value) pairs. Sort it by value, highest first. Put it in answer.",
+    "hint": "sorted(items, key=lambda pair: pair[1], reverse=True). lambda is a tiny one-line function.",
+    "ordered": true,
+    "setup": "items = [('SN1001', 120), ('SN1002', 95), ('SN1005', 300), ('SN1004', 180)]\n",
+    "fingerprint": "0af131b0a520f21684e8bbdac362037be65ec811414dc64bf91c84f8f06be430"
+  },
+  {
+    "id": 43,
+    "level": 5,
+    "question": "Import pandas as pd, load data/assets.csv into df, and put the number of rows in answer.",
+    "hint": "import pandas as pd, then df = pd.read_csv('data/assets.csv'). len(df) counts rows.",
+    "ordered": false,
+    "fingerprint": "a8f2ecf6c811b67c050190173c8b89ce2c99b7993d29235ff3bf656b6a2c505e"
+  },
+  {
+    "id": 44,
+    "level": 5,
+    "question": "Load data/assets.csv and put the list of its column names in answer.",
+    "hint": "df.columns holds the column names. Wrap in list().",
+    "ordered": true,
+    "fingerprint": "7069ee4a0c9f4b58ff9079690bbd8b016fff39bb87f66fdd1accd6458469ef43"
+  },
+  {
+    "id": 45,
+    "level": 5,
+    "question": "Load data/assets.csv and put just the brand column in answer.",
+    "hint": "df['brand'] picks one column.",
+    "ordered": false,
+    "fingerprint": "f9dce711b2f990c8567a275dd948ad1706c22342137fd64d0fa8331e97b65236"
+  },
+  {
+    "id": 46,
+    "level": 5,
+    "question": "Load data/assets.csv and put just the serial and value_gbp columns in answer.",
+    "hint": "Two columns need double brackets: df[['serial', 'value_gbp']].",
+    "ordered": false,
+    "fingerprint": "70bc7b4c79f55f03d37d89c0a9fe6f23bffb90e4cd5024571fa88d7a6ea1b488"
+  },
+  {
+    "id": 47,
+    "level": 5,
+    "question": "Load data/assets.csv and put its first 3 rows (all columns) in answer.",
+    "hint": "df.head(3).",
+    "ordered": false,
+    "fingerprint": "f4b0d9ef5f63eae23fd60dc4c19b2fce250514a3f562249b38c1d32657bedefd"
+  },
+  {
+    "id": 48,
+    "level": 5,
+    "question": "Load data/assets.csv and put the rows (all columns) for Dell assets in answer.",
+    "hint": "df[df['brand'] == 'Dell'] keeps the rows where the condition is True.",
+    "ordered": false,
+    "fingerprint": "162862410a281dc064536106907038ef3266206d1ff217dcb8b1b54a77928963"
+  },
+  {
+    "id": 49,
+    "level": 5,
+    "question": "Load data/assets.csv and put the serials of assets worth more than 100 in answer.",
+    "hint": "Filter the rows first, then pick the 'serial' column.",
+    "ordered": false,
+    "fingerprint": "8a6d8a025272e2fae13a34fefb95db5d690d8325eb385273ad17c1b0bc3763e6"
+  },
+  {
+    "id": 50,
+    "level": 5,
+    "question": "Load data/assets.csv and put the total of value_gbp in answer.",
+    "hint": "df['value_gbp'].sum()",
+    "ordered": false,
+    "fingerprint": "ffdfe1a1af40cb05bd304d3b75c8debc7da83a907f8d11b565f8d20a37bca11d"
+  },
+  {
+    "id": 51,
+    "level": 5,
+    "question": "Load data/assets.csv and put the average value_gbp in answer.",
+    "hint": ".mean() gives the average. (Marked to 2 decimal places.)",
+    "ordered": false,
+    "fingerprint": "fa21e0d873a87dbbe6ea16a3090c164bfc9a1b0b0b829058fcd8deed119bf002"
+  },
+  {
+    "id": 52,
+    "level": 5,
+    "question": "Load data/assets.csv and put the serial and value_gbp columns, sorted highest value first, in answer.",
+    "hint": "df.sort_values('value_gbp', ascending=False), then pick the two columns.",
+    "ordered": true,
+    "fingerprint": "b4c0c1593dda957800745e5d7bdf5f87e34bd2c27d478e07624f9627f6fe714c"
+  },
+  {
+    "id": 53,
+    "level": 6,
+    "question": "Count how many assets each brand has. Put the result in answer.",
+    "hint": "assets['brand'].value_counts()",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "47f578862798f047bd3695f028b91c2e0863cec220dc2de41aa4dd0a31dc18dd"
+  },
+  {
+    "id": 54,
+    "level": 6,
+    "question": "How many DIFFERENT asset types are there? Put the number in answer.",
+    "hint": ".nunique() counts distinct values.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "46b1884167c4edd308bcf0c04163dd02d05c9742b35e86b57b5f7ed1b82f3850"
+  },
+  {
+    "id": 55,
+    "level": 6,
+    "question": "Put the rows (all columns) for laptops and phones in answer.",
+    "hint": "assets['asset_type'].isin(['Laptop', 'Phone']) gives True/False per row.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "572a808f39300e6e4e04cd72f41890b00b1d18a8e5c2e91bf869a994d415cc42"
+  },
+  {
+    "id": 56,
+    "level": 6,
+    "question": "Put the rows (all columns) for Dell assets worth more than 150 in answer.",
+    "hint": "Combine conditions with & and put brackets round each: (cond1) & (cond2).",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "a5c510bae30cf01554f2fb6680d39199184d244e53629833e68365be80682767"
+  },
+  {
+    "id": 57,
+    "level": 6,
+    "question": "Put the serial of the most valuable asset in answer (just the text).",
+    "hint": "assets['value_gbp'].idxmax() gives the row label; use assets.loc[that, 'serial'].",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "87fe8afb07ae5b28f97e4f002ad96534b4d6f6bee786f7d3ea69f2ce15c094dc"
+  },
+  {
+    "id": 58,
+    "level": 6,
+    "question": "Add a column value_vat to assets (value_gbp times 1.2), then put the whole assets table in answer.",
+    "hint": "assets['value_vat'] = assets['value_gbp'] * 1.2 makes a new column.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "67be22b927dd0d15b2c1ecf3015e83aba91f222da8d2fd9d4717972822a11b77"
+  },
+  {
+    "id": 59,
+    "level": 6,
+    "question": "Put the rows (all columns) of jobs that have no end_date in answer.",
+    "hint": "jobs['end_date'].isna() is True where the value is missing.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "739377698af5a151c1370f4019e515f11692883e73a801386a254f8155bbe6d2"
+  },
+  {
+    "id": 60,
+    "level": 6,
+    "question": "Count how many jobs there are of each job_type. Put it in answer.",
+    "hint": "value_counts() on the job_type column.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "595e468e4ef51cb13fc7921ca291cb086faeb07cb7314a885630a966d3487ed9"
+  },
+  {
+    "id": 61,
+    "level": 6,
+    "question": "What's the total devices across all Onsite erasure jobs? Put it in answer.",
+    "hint": "Filter the rows, then .sum() the devices column.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "8fa0b950aea35079b6d07b60d28dab05178e27c25f2c199cc89e60229e243f6b"
+  },
+  {
+    "id": 62,
+    "level": 6,
+    "question": "Put the names of the customers in the Finance sector in answer.",
+    "hint": "Filter customers by sector, then pick 'name'.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "68100bbb28d99bb0704f5fa3ab184b7fb3b2299fd3bebd8bc7f990952c8625b1"
+  },
+  {
+    "id": 63,
+    "level": 7,
+    "question": "messy is a messy copy of some asset data. How many rows does it have? Put it in answer.",
+    "hint": "Same as before: len(messy).",
+    "ordered": false,
+    "setup": "import pandas as pd\nmessy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "a8f2ecf6c811b67c050190173c8b89ce2c99b7993d29235ff3bf656b6a2c505e"
+  },
+  {
+    "id": 64,
+    "level": 7,
+    "question": "Count the missing values in each column of messy. Put the result in answer.",
+    "hint": "messy.isna().sum() counts the True values per column.",
+    "ordered": false,
+    "setup": "import pandas as pd\nmessy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "78bc0bb5f8409d4c9384c933c8ea51cb9d7953ebec70bd21cbdd37fc8d5c7006"
+  },
+  {
+    "id": 65,
+    "level": 7,
+    "question": "Remove exact duplicate rows from messy. Put the number of rows left in answer.",
+    "hint": "messy.drop_duplicates() returns a copy without repeats.",
+    "ordered": false,
+    "setup": "import pandas as pd\nmessy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "589ffd3acf522ae81192579f297589e93b0c41f748b224d1b4bb5c857a2f70cb"
+  },
+  {
+    "id": 66,
+    "level": 7,
+    "question": "Clean the brand column: remove outside spaces and make it lower case. Put the cleaned column in answer.",
+    "hint": "Text methods on a column go through .str: messy['brand'].str.strip().str.lower()",
+    "ordered": false,
+    "setup": "import pandas as pd\nmessy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "8ebb280b120570dafd30f868b27ebb5ba0a91d9d35d03f765b9f098f7184204f"
+  },
+  {
+    "id": 67,
+    "level": 7,
+    "question": "Fix asset_type so each word starts with a capital ('laptop' -> 'Laptop'), then count each type (keep duplicates). Put the counts in answer.",
+    "hint": ".str.title() capitalises, then .value_counts().",
+    "ordered": false,
+    "setup": "import pandas as pd\nmessy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "8f646c639a7a9b4170555f0e188d0e4da60c2207456bef717cb7057eb5510a70"
+  },
+  {
+    "id": 68,
+    "level": 7,
+    "question": "Fill the missing value_gbp cells with 0, then put the total value in answer (keep duplicates).",
+    "hint": "messy['value_gbp'].fillna(0).sum()",
+    "ordered": false,
+    "setup": "import pandas as pd\nmessy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "94f732ad7e740ee5fce34deb079896d55d74f640ee66190db9c568370afdbb71"
+  },
+  {
+    "id": 69,
+    "level": 7,
+    "question": "Drop the rows where brand is missing. Put the number of rows left in answer.",
+    "hint": "messy.dropna(subset=['brand'])",
+    "ordered": false,
+    "setup": "import pandas as pd\nmessy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "589ffd3acf522ae81192579f297589e93b0c41f748b224d1b4bb5c857a2f70cb"
+  },
+  {
+    "id": 70,
+    "level": 7,
+    "question": "Turn received_date into real dates with pd.to_datetime, then put the latest date in answer.",
+    "hint": "pd.to_datetime(messy['received_date']).max()",
+    "ordered": false,
+    "setup": "import pandas as pd\nmessy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "9a64b400a66d1f9c9f0e14a848fce05f868144f1a4c2fc634f3ea874c0677731"
+  },
+  {
+    "id": 71,
+    "level": 7,
+    "question": "Full clean: drop duplicates, strip + lower-case brand, fill missing value_gbp with 0. Then put the total value per brand in answer.",
+    "hint": "Do the three steps on a copy (clean = messy.drop_duplicates().copy() ...), then clean.groupby('brand')['value_gbp'].sum().",
+    "ordered": false,
+    "setup": "import pandas as pd\nmessy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "fcb2a3651a1b576db9e062d8a97b81dde069eca05c256ee43f7795637b2b1eae"
+  },
+  {
+    "id": 72,
+    "level": 7,
+    "question": "Make a value_band column: 'High' if value_gbp is 150 or more, otherwise 'Low' (missing counts as Low). Put the column in answer.",
+    "hint": "messy['value_gbp'].apply(lambda v: 'High' if v >= 150 else 'Low')",
+    "ordered": false,
+    "setup": "import pandas as pd\nmessy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "2e019f51bf956baf35d8bf4862f738e32e75849a8c11488aa5d184d7e0f7c653"
+  },
+  {
+    "id": 73,
+    "level": 8,
+    "question": "Total value_gbp for each brand. Put it in answer.",
+    "hint": "assets.groupby('brand')['value_gbp'].sum()",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "119112a757d17e8e53116094634f336c385b5efdc71e3cd9734c2f99f55a40ad"
+  },
+  {
+    "id": 74,
+    "level": 8,
+    "question": "How many assets of each asset_type? Use groupby. Put it in answer.",
+    "hint": "assets.groupby('asset_type').size()",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "a9f7ee58c91828ba28d033f438a93ecb2d17772faa464b360a58be4d45867307"
+  },
+  {
+    "id": 75,
+    "level": 8,
+    "question": "Average value_gbp for each asset_type. Put it in answer.",
+    "hint": "groupby, then .mean().",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "e3a0b209f3ff4093e4871831a34363bf9ccba1ef3de65b947d87a29bd7720777"
+  },
+  {
+    "id": 76,
+    "level": 8,
+    "question": "For each asset_type, the count and the total of value_gbp, in that order. Put it in answer.",
+    "hint": ".agg(['count', 'sum']) does several sums at once.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "2977366816c5fa99bc870298c25ff4434acf9d44c0515e24ec16a69fef4c7465"
+  },
+  {
+    "id": 77,
+    "level": 8,
+    "question": "Total value per asset_type, but only the types whose total is over 200. Put it in answer.",
+    "hint": "Make the totals first, then filter them: totals[totals > 200].",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "8f2c8299c1a470b1a2dfca00720100819cdaef3e3fb11147ecc0054d56a62796"
+  },
+  {
+    "id": 78,
+    "level": 8,
+    "question": "The top 2 brands by total value_gbp, biggest first. Put it in answer.",
+    "hint": "groupby + sum, then .sort_values(ascending=False).head(2).",
+    "ordered": true,
+    "preload": true,
+    "fingerprint": "1ffd8b90a0830da4f548fdff1066111bfb719cce64d207a8dde41c8c4c6be385"
+  },
+  {
+    "id": 79,
+    "level": 8,
+    "question": "Total devices for each job_type. Put it in answer.",
+    "hint": "Same pattern, on the jobs table.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "2dae5404454b6ecdabe07c50ffffb3658014161a3caf07bbac0040327a4a1923"
+  },
+  {
+    "id": 80,
+    "level": 8,
+    "question": "Make a short code for each status using map: Erased->E, Awaiting erasure->A, Recycled->R, Resold->S. Put the new column in answer.",
+    "hint": "Make a dictionary of old -> new, then assets['status'].map(that_dict).",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "eca6dc5d6737604989935c72d5ece2240f948a418d6f9cd2f995e0abcbc51947"
+  },
+  {
+    "id": 81,
+    "level": 9,
+    "question": "Merge jobs with customers on customer_id. Put just the job_id and name columns in answer.",
+    "hint": "jobs.merge(customers, on='customer_id'), then pick the two columns.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "46e407a62ef1ad142b932181ef1ac04a716037e87e30afd7d70535b04cd553b8"
+  },
+  {
+    "id": 82,
+    "level": 9,
+    "question": "Show each asset's serial with the job_type it came in on. Put the serial and job_type columns in answer.",
+    "hint": "Merge assets with job_assets on asset_id, then with jobs on job_id.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "22a1628662b969efc3f5faeb968bad199142e5e62391fa32372eb13406391605"
+  },
+  {
+    "id": 83,
+    "level": 9,
+    "question": "Which customers have no jobs? Put their names in answer.",
+    "hint": "customers.merge(jobs, on='customer_id', how='left'), then keep rows where job_id is missing.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "196be0388f7131c6b5d45efb4aac81cc9caf2f88a65824dac193f43191da1bed"
+  },
+  {
+    "id": 84,
+    "level": 9,
+    "question": "Total devices for each customer name. Put it in answer.",
+    "hint": "Merge jobs with customers, then groupby('name').",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "ced9557ad4acb6641ae72b5cf0d66bbc1246f860307e80474589a57afdf8f774"
+  },
+  {
+    "id": 85,
+    "level": 9,
+    "question": "Total asset value_gbp for each customer name (customers who sent assets). Put it in answer.",
+    "hint": "Chain merges: assets -> job_assets -> jobs -> customers, then groupby name.",
+    "ordered": false,
+    "preload": true,
+    "fingerprint": "89262561f49019c41dd1f3c24aaa5b61980fec668ab955611ec99e76759d6048"
+  },
+  {
+    "id": 86,
+    "level": 9,
+    "question": "Stack the serial columns of assets and messy together, and count how many DIFFERENT serials there are. Put it in answer.",
+    "hint": "pd.concat([series1, series2]) stacks them; then .nunique().",
+    "ordered": false,
+    "preload": true,
+    "setup": "messy = pd.read_csv('data/messy_assets.csv')\n",
+    "fingerprint": "3bcf2afdb32ea342100e69fd054bb7052791450672fdfa8a269e36a5fa7d5b7a"
+  },
+  {
+    "id": 87,
+    "level": 10,
+    "question": "Stock-take! expected and scanned are loaded. Clean the scanned serials (strip spaces, capitals), then put the serials that were expected but NOT scanned in answer.",
+    "hint": "Clean with .str.strip().str.upper(). Then expected[~expected['serial'].isin(clean)]['serial']. ~ means NOT.",
+    "ordered": false,
+    "setup": "import pandas as pd\nexpected = pd.read_csv('data/stocktake_expected.csv')\nscanned = pd.read_csv('data/stocktake_scanned.csv')\n",
+    "fingerprint": "513482120d663d22fc163875aaad44f90c2ba539d2fd745f03f9df3bbf8bebc8"
+  },
+  {
+    "id": 88,
+    "level": 10,
+    "question": "Same stock-take. Put the (cleaned) serials that were scanned but NOT expected in answer.",
+    "hint": "Clean first, then keep the cleaned scanned serials that aren't in expected['serial'].",
+    "ordered": false,
+    "setup": "import pandas as pd\nexpected = pd.read_csv('data/stocktake_expected.csv')\nscanned = pd.read_csv('data/stocktake_scanned.csv')\n",
+    "fingerprint": "59c72499cfca6dcbad01f0d52ecd740756ade277bcdf2f584d1d299832374896"
+  },
+  {
+    "id": 89,
+    "level": 10,
+    "question": "Make a summary dictionary with keys 'expected', 'scanned', 'missing', 'extra' (all counts, after cleaning). Put it in answer.",
+    "hint": "Work out each number, then answer = {'expected': ..., 'scanned': ..., 'missing': ..., 'extra': ...}",
+    "ordered": false,
+    "setup": "import pandas as pd\nexpected = pd.read_csv('data/stocktake_expected.csv')\nscanned = pd.read_csv('data/stocktake_scanned.csv')\n",
+    "fingerprint": "13dbdac817a05c1376357b2d72a5138f937d3ce19e0b84484cf8c3885b79f93c"
+  },
+  {
+    "id": 90,
+    "level": 10,
+    "question": "Write a function reconcile(expected, scanned) that returns a sorted list of missing serials (clean the scanned ones inside it). Put reconcile(expected, scanned) in answer.",
+    "hint": "Put your steps from the last questions inside def reconcile(expected, scanned):, end with return sorted(...).",
+    "ordered": true,
+    "setup": "import pandas as pd\nexpected = pd.read_csv('data/stocktake_expected.csv')\nscanned = pd.read_csv('data/stocktake_scanned.csv')\n",
+    "fingerprint": "513482120d663d22fc163875aaad44f90c2ba539d2fd745f03f9df3bbf8bebc8"
+  }
+]

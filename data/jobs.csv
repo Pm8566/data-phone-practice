@@ -1,0 +1,7 @@
+job_id,customer_id,job_type,start_date,end_date,devices
+101,1,Onsite erasure,2026-09-01,2026-09-02,40
+102,2,Collection,2026-09-03,2026-09-03,25
+103,3,Onsite erasure,2026-09-07,2026-09-11,1500
+104,1,Collection,2026-09-10,2026-09-10,12
+105,4,Collection,2026-09-12,,30
+106,2,Onsite erasure,2026-09-15,,60

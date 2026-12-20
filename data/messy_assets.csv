@@ -1,0 +1,9 @@
+serial,brand,asset_type,value_gbp,received_date
+SN2001, dell ,Laptop,120,2026-10-01
+SN2002,HP,laptop,95,2026-10-01
+SN2003,Lenovo,Desktop,,2026-10-02
+SN2004,DELL,Phone,180,2026-10-03
+SN2002,HP,laptop,95,2026-10-01
+SN2005,Apple,Phone,210,2026-10-05
+SN2006,,Laptop,150,2026-10-06
+SN2007,samsung,Phone,70,

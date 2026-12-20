@@ -1,4 +1,4 @@
-name: Daily SQL question
+name: Daily practice questions
 
 on:
   workflow_dispatch:
@@ -10,20 +10,26 @@ permissions:
 jobs:
   post:
     runs-on: ubuntu-latest
+    strategy:
+      max-parallel: 1
+      matrix:
+        track: [sql, python]
     env:
       GH_TOKEN: ${{ github.token }}
+      LABEL: ${{ matrix.track }}-question
     steps:
       - uses: actions/checkout@v4
 
-      - name: Count open questions
+      - name: Count open questions in this track
         id: open
-        run: echo "count=$(gh issue list --label sql-question --state open --json number --jq length)" >> "$GITHUB_OUTPUT"
+        run: echo "count=$(gh issue list --label "$LABEL" --state open --json number --jq length)" >> "$GITHUB_OUTPUT"
 
       - name: Post the next question
         if: steps.open.outputs.count == '0'
         run: |
-          python3 post_question.py
+          export LAST_TITLE="$(gh issue list --label "$LABEL" --state all --limit 1 --json title --jq '.[0].title // ""')"
+          python3 post_question.py ${{ matrix.track }}
           if [ -f title.txt ]; then
-            gh label create sql-question --color 1f6feb --force
-            gh issue create --title "$(cat title.txt)" --body-file body.txt --label sql-question --assignee Pm8566
+            gh label create "$LABEL" --color 1f6feb --force
+            gh issue create --title "$(cat title.txt)" --body-file body.txt --label "$LABEL" --assignee Pm8566
           fi

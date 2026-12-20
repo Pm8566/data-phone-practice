@@ -198,5 +198,754 @@
     "hint": "GROUP BY, SUM, then HAVING on the SUM.",
     "ordered": false,
     "fingerprint": "8f2c8299c1a470b1a2dfca00720100819cdaef3e3fb11147ecc0054d56a62796"
+  },
+  {
+    "id": 26,
+    "level": 6,
+    "question": "Show the serial of every laptop worth more than 100 pounds.",
+    "hint": "Two conditions joined with AND.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "038afd91023f03ddf3159eb601763b4245aa8c922e5edf07cb375db3532ffd10"
+  },
+  {
+    "id": 27,
+    "level": 6,
+    "question": "Show the serial and brand of every asset made by Dell or HP.",
+    "hint": "OR means either condition can be true. Or try IN ('Dell', 'HP').",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "ea3954602650a2536ea76db94cd0e54c968890f710a7635b523bfdcb14293ee9"
+  },
+  {
+    "id": 28,
+    "level": 6,
+    "question": "Show the serial and status of every asset that is NOT Erased.",
+    "hint": "'Not equal' is written <> (or !=).",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "26ccca84b140d39cdac1912c5fad3bf1e2afa760a5117cd198ce5abf4fb60087"
+  },
+  {
+    "id": 29,
+    "level": 6,
+    "question": "Show the serial and value_gbp of assets worth from 70 to 150 pounds (including 70 and 150).",
+    "hint": "BETWEEN 70 AND 150 includes both ends.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "f0cfb1f3de65542ff3329bb21a856d30c16d66910cd2ce9c9021720436292511"
+  },
+  {
+    "id": 30,
+    "level": 6,
+    "question": "Show the serial and brand of every Apple or Samsung asset, using IN.",
+    "hint": "IN ('A', 'B') is a short way to write several ORs.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "b2e5c45fe820e8347ccdb80c8c948eca7cd08bbfa52e0909e728d5314a64baec"
+  },
+  {
+    "id": 31,
+    "level": 6,
+    "question": "Show the serial and brand of every asset whose brand starts with the letter L.",
+    "hint": "LIKE 'L%' : % means 'any letters after this'.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "f27ab423f2721e4b77d05a50243a37567bbda880346d6c7ee0562d4abd38e5e1"
+  },
+  {
+    "id": 32,
+    "level": 6,
+    "question": "Show the job_id of every job that has no end_date yet (still in progress).",
+    "hint": "Missing values are NULL. You can't use = NULL, you need IS NULL.",
+    "ordered": false,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "369411fc736ad39222cc0277476182dc2dc5992900189a8f79138a192e9e19f5"
+  },
+  {
+    "id": 33,
+    "level": 6,
+    "question": "Show the job_id and end_date of every job that HAS an end_date.",
+    "hint": "The opposite of IS NULL is IS NOT NULL.",
+    "ordered": false,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "f240518c276d03ba8a23a82b331b9fc80603f44ae44fd28535d18c9143495dd2"
+  },
+  {
+    "id": 34,
+    "level": 6,
+    "question": "Show the serial and the value_gbp with 20% VAT added (value_gbp times 1.2).",
+    "hint": "You can do maths right inside SELECT: column * 1.2. Serial first.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "1856213878c86857d8a073510a639cb8063c32c227ff67288512b19d591fa601"
+  },
+  {
+    "id": 35,
+    "level": 6,
+    "question": "What is the average value_gbp of all assets, rounded to 1 decimal place?",
+    "hint": "ROUND(number, 1) rounds to 1 decimal place. Put AVG inside it.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "0f67cfde93482e157062d8d7cbf0b3536af276fb74f8ac88842d322081f5e3be"
+  },
+  {
+    "id": 36,
+    "level": 6,
+    "question": "Show the serial and value_gbp of laptops or desktops that are worth under 100 pounds.",
+    "hint": "Mixing AND with OR needs brackets: (type = 'Laptop' OR type = 'Desktop') AND ...",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "e9f7ef6caa8f72841a5eac717b86e85ee7bd92e1802bd70b99a19b333cf7a007"
+  },
+  {
+    "id": 37,
+    "level": 6,
+    "question": "Show the job_id and devices of jobs that started in September 2026 and had more than 30 devices.",
+    "hint": "start_date LIKE '2026-09%' finds any day in September. Then AND devices > 30.",
+    "ordered": false,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "96685e6a7039bd7a9c4fe797dbb6c4a173e316131f9c4f867da03fa1da10a266"
+  },
+  {
+    "id": 38,
+    "level": 7,
+    "question": "Show each serial, and the word 'High' if its value_gbp is 150 or more, otherwise 'Low'.",
+    "hint": "CASE WHEN condition THEN 'High' ELSE 'Low' END. Serial first.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "6ef6d00a41cde91b101f228ed06a04b855b9b4b9b42adbfd6d96d7c897c3fb09"
+  },
+  {
+    "id": 39,
+    "level": 7,
+    "question": "Show each brand once, in CAPITAL letters.",
+    "hint": "UPPER(column) makes text capitals. Combine with DISTINCT.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "1df2cf8289c195cf7419fd04a2f7cab0b864a55295270c0837e38784aaf0faef"
+  },
+  {
+    "id": 40,
+    "level": 7,
+    "question": "Show each serial and how many letters are in its brand name.",
+    "hint": "LENGTH(text) counts the characters.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "9b707e33f529679b680d0776dce2d612960c8c9b70e9039b6d405b75364c7f0b"
+  },
+  {
+    "id": 41,
+    "level": 7,
+    "question": "Show the name of every customer in the Finance sector.",
+    "hint": "New table! Look at the columns listed below the question.",
+    "ordered": false,
+    "tables": [
+      "customers"
+    ],
+    "fingerprint": "68100bbb28d99bb0704f5fa3ab184b7fb3b2299fd3bebd8bc7f990952c8625b1"
+  },
+  {
+    "id": 42,
+    "level": 7,
+    "question": "Show each job_id and the month part of its start_date (like '09').",
+    "hint": "strftime('%m', date) gives the month. SUBSTR(start_date, 6, 2) works too.",
+    "ordered": false,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "50ff46f51b0f369da4402dbc23a703f84419b37ce1db65d959706c4bfaa9e3af"
+  },
+  {
+    "id": 43,
+    "level": 7,
+    "question": "For every finished job, show the job_id and how many days it took (end_date minus start_date).",
+    "hint": "julianday(date) turns a date into a number of days, so you can subtract. Skip jobs with no end_date.",
+    "ordered": false,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "48313e9920db9fb6ef52f823bd462d3dc15799b47484d34fb94508f7c975de07"
+  },
+  {
+    "id": 44,
+    "level": 7,
+    "question": "Label each asset 'High' (value_gbp 150 or more) or 'Low', then show each label and how many assets have it.",
+    "hint": "Use the same CASE as before, and GROUP BY it. Label first, then COUNT(*).",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "e0d0673bc24e4e2a614be5f3723b233e4635c4213ca7b06f3affddf70924216a"
+  },
+  {
+    "id": 45,
+    "level": 7,
+    "question": "Show each serial and its status, but show 'Pending' instead of 'Awaiting erasure'.",
+    "hint": "CASE WHEN status = 'Awaiting erasure' THEN 'Pending' ELSE status END. REPLACE() works too.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "1a0f72d2af2fb768965f2f4cea21355aa7ffc3c91f223bfdfefece5bc9141d54"
+  },
+  {
+    "id": 46,
+    "level": 7,
+    "question": "Show each job_id and its end_date, but show 'In progress' where there is no end_date.",
+    "hint": "COALESCE(column, 'In progress') uses the column, or the text if it's NULL.",
+    "ordered": false,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "30694effe1a5d035805cfe7ccc3434c7e9eef3fd2529afc717f814b94c8680d8"
+  },
+  {
+    "id": 47,
+    "level": 7,
+    "question": "Show the number part of each serial (the bit after 'SN', like '1001').",
+    "hint": "SUBSTR(text, start) cuts text from a position. Positions start at 1.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "cdb309a54350e6518ef11f1a96f2ac96889608b914b9af3c316a708864f47dbf"
+  },
+  {
+    "id": 48,
+    "level": 8,
+    "question": "Show each job_id with the name of its customer.",
+    "hint": "JOIN customers ON jobs.customer_id = customers.customer_id. job_id first.",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "46e407a62ef1ad142b932181ef1ac04a716037e87e30afd7d70535b04cd553b8"
+  },
+  {
+    "id": 49,
+    "level": 8,
+    "question": "Show each asset's serial with the job_id it came in on.",
+    "hint": "job_assets links assets to jobs. Join it ON assets.asset_id = job_assets.asset_id.",
+    "ordered": false,
+    "tables": [
+      "assets",
+      "job_assets"
+    ],
+    "fingerprint": "f078d883dff2e0fa8160d73d937b32d190eb03964a515fc64d9d02f10cf5e179"
+  },
+  {
+    "id": 50,
+    "level": 8,
+    "question": "Show the customer name and start_date of every Onsite erasure job.",
+    "hint": "JOIN first, then WHERE job_type = 'Onsite erasure'. Name first.",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "a13c10758998406971757839386ab03a9231d13a6e1c27b22195fe261f109337"
+  },
+  {
+    "id": 51,
+    "level": 8,
+    "question": "Show every customer name and how many jobs they have, including customers with 0 jobs.",
+    "hint": "LEFT JOIN keeps customers with no jobs. COUNT(jobs.job_id) counts 0 for them (COUNT(*) wouldn't).",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "0f42e0032c6aa07f55d422b9274c01b484e17460637c53c970dc797ab92d0e59"
+  },
+  {
+    "id": 52,
+    "level": 8,
+    "question": "Show the name of any customer that has no jobs at all.",
+    "hint": "LEFT JOIN, then WHERE jobs.job_id IS NULL.",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "196be0388f7131c6b5d45efb4aac81cc9caf2f88a65824dac193f43191da1bed"
+  },
+  {
+    "id": 53,
+    "level": 8,
+    "question": "Show each job_id and how many assets are linked to it, including jobs with none.",
+    "hint": "Start FROM jobs, LEFT JOIN job_assets, GROUP BY job_id, COUNT(job_assets.asset_id).",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "job_assets"
+    ],
+    "fingerprint": "5509e2b6167e81f4ad4f512f903e83006e7b280e2000be5f3b1f9511653079dd"
+  },
+  {
+    "id": 54,
+    "level": 8,
+    "question": "Show every asset's serial with the name of the customer it came from.",
+    "hint": "Chain three joins: assets -> job_assets -> jobs -> customers.",
+    "ordered": false,
+    "tables": [
+      "assets",
+      "job_assets",
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "a9219a3ba50d90da745b8faa8e0cf5c9ac8176f181bf0e85fdc33092049733a8"
+  },
+  {
+    "id": 55,
+    "level": 8,
+    "question": "Show each customer name and the total value_gbp of the assets they sent (only customers who sent assets).",
+    "hint": "Same chain of joins as before, then GROUP BY name with SUM(value_gbp).",
+    "ordered": false,
+    "tables": [
+      "assets",
+      "job_assets",
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "89262561f49019c41dd1f3c24aaa5b61980fec668ab955611ec99e76759d6048"
+  },
+  {
+    "id": 56,
+    "level": 8,
+    "question": "Show each city and the total devices across all jobs for customers in that city (only cities with jobs).",
+    "hint": "Join jobs to customers, GROUP BY city, SUM(devices).",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "6bf68b50d66a1d9576537ed65982affba9decaa269f13da3829874de0271b552"
+  },
+  {
+    "id": 57,
+    "level": 8,
+    "question": "Show the serial of every asset that came from a Finance customer.",
+    "hint": "Join all the way to customers, then WHERE sector = 'Finance'.",
+    "ordered": false,
+    "tables": [
+      "assets",
+      "job_assets",
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "5a83c815abb709bf85aa34dadb177f24ac3bed7d8f1ebbacb17a15aa2c9434b3"
+  },
+  {
+    "id": 58,
+    "level": 8,
+    "question": "Show each customer name and how many DIFFERENT asset types they sent.",
+    "hint": "COUNT(DISTINCT column) counts each value once.",
+    "ordered": false,
+    "tables": [
+      "assets",
+      "job_assets",
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "8f1d07ada984b138d85954c8a71e68e1af09419d182ff0cf6e9dd8f5cc2858be"
+  },
+  {
+    "id": 59,
+    "level": 8,
+    "question": "Which customer has the most devices across all their jobs? Show the name and that total.",
+    "hint": "GROUP BY name, SUM(devices), ORDER BY the sum DESC, LIMIT 1.",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "b52ccaf3e1e1d5bc2bb05fd1cd455449579fa68d2d027f09417920cd542afc10"
+  },
+  {
+    "id": 60,
+    "level": 8,
+    "question": "Show each sector and the average devices per job for that sector (only sectors with jobs).",
+    "hint": "Join, GROUP BY sector, AVG(devices). Don't round it.",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "2dc399359e3642785453a1ed54bfb957c716473182e3e9d6382d2120b1097817"
+  },
+  {
+    "id": 61,
+    "level": 8,
+    "question": "Show the job_id and customer name of every job still in progress (no end_date).",
+    "hint": "JOIN, then WHERE end_date IS NULL. job_id first.",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "cc055e64169eaa2cd7e30f344d5bce56b5ad96c7ed09c7444c073ec1bd7f172d"
+  },
+  {
+    "id": 62,
+    "level": 8,
+    "question": "Show each brand and customer name pair once (which brands each customer sent), no repeats.",
+    "hint": "SELECT DISTINCT brand, name across the joined tables. Brand first.",
+    "ordered": false,
+    "tables": [
+      "assets",
+      "job_assets",
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "2a6f92b8bfa54d050a5050d35d19a6814a5831c0e72c2a1a5e984fa297cf3949"
+  },
+  {
+    "id": 63,
+    "level": 9,
+    "question": "Show the serial and value_gbp of assets worth more than the average value.",
+    "hint": "A subquery is a query inside brackets: WHERE value_gbp > (SELECT AVG(value_gbp) FROM assets).",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "4d6f0f9236199871371b8ae6b8123d6abd254f14c85f48b57ad6d4b3871951be"
+  },
+  {
+    "id": 64,
+    "level": 9,
+    "question": "Show the serial of the most valuable asset, using a subquery with MAX (no ORDER BY).",
+    "hint": "WHERE value_gbp = (SELECT MAX(value_gbp) FROM assets).",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "87fe8afb07ae5b28f97e4f002ad96534b4d6f6bee786f7d3ea69f2ce15c094dc"
+  },
+  {
+    "id": 65,
+    "level": 9,
+    "question": "Show the name of each customer that has at least one Onsite erasure job, using IN with a subquery.",
+    "hint": "WHERE customer_id IN (SELECT customer_id FROM jobs WHERE ...). Each name once.",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "6e22414e917c66e790b7a705fcb0fa3c1a4e526e631f68f50bd8fcd9ae4e5843"
+  },
+  {
+    "id": 66,
+    "level": 9,
+    "question": "Show the job_id and devices of jobs with more devices than the average job.",
+    "hint": "Compare devices with (SELECT AVG(devices) FROM jobs).",
+    "ordered": false,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "59a44cfaf53748dfd5c65f53c04a1e2d62f04c6499fd9375cd833ce4ef25ca39"
+  },
+  {
+    "id": 67,
+    "level": 9,
+    "question": "Using WITH, total the devices per customer_id, then show the names of customers whose total is over 50, with the total.",
+    "hint": "WITH totals AS (SELECT customer_id, SUM(devices) AS total FROM jobs GROUP BY customer_id) SELECT ... JOIN totals ...",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "24cbf4b2221e58ae8ff1d9a1ac694fef9ba64ca57b9c119e1baae70f1f7dea88"
+  },
+  {
+    "id": 68,
+    "level": 9,
+    "question": "How many brands have more than one asset? (Just the number.)",
+    "hint": "Put a GROUP BY ... HAVING query inside FROM ( ... ), then COUNT(*) its rows.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "06d033ece6645de592db973644cf7357255f24536ff7b03c3b2ace10736f7636"
+  },
+  {
+    "id": 69,
+    "level": 9,
+    "question": "Which asset_type has the highest average value_gbp? Show the type and that average.",
+    "hint": "GROUP BY asset_type, AVG, ORDER BY it DESC, LIMIT 1.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "79a843d3097bed8b871d756bb985cf79f6d276d9885074ae6a991c1165883120"
+  },
+  {
+    "id": 70,
+    "level": 9,
+    "question": "Show the job_id of any job with no assets linked to it, using NOT IN.",
+    "hint": "WHERE job_id NOT IN (SELECT job_id FROM job_assets).",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "job_assets"
+    ],
+    "fingerprint": "0d9662163bebee71b60d9833aed9040d96d57dd003e57dc9e2e4a3ebf7912ba5"
+  },
+  {
+    "id": 71,
+    "level": 9,
+    "question": "Show the name of each customer that has a job with more than 100 devices, using EXISTS.",
+    "hint": "WHERE EXISTS (SELECT 1 FROM jobs j WHERE j.customer_id = customers.customer_id AND j.devices > 100).",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "589fbb76050ec502ed594c41c1963561385b0c82fb37dab12a868667d3312fc1"
+  },
+  {
+    "id": 72,
+    "level": 9,
+    "question": "Show each serial, its value_gbp, and the average value_gbp of its asset_type next to it.",
+    "hint": "Make the averages per type in a WITH (or subquery), then JOIN it back on asset_type. Serial, value, average.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "37abd3d1c9a09c8372face87c63f3ec0afab0960c76a3014105665b168a16742"
+  },
+  {
+    "id": 73,
+    "level": 9,
+    "question": "Show each serial and how far its value_gbp is above or below the overall average, rounded to 2 decimal places.",
+    "hint": "value_gbp - (SELECT AVG(value_gbp) FROM assets), all inside ROUND(..., 2).",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "716e02eae2a4c64a33756b7209c0ac158370b26d260c8d76b781c3bc41d74b86"
+  },
+  {
+    "id": 74,
+    "level": 9,
+    "question": "Using WITH, show each customer name with their number of jobs and total devices (only customers with jobs).",
+    "hint": "WITH stats AS (SELECT customer_id, COUNT(*) ..., SUM(devices) ... GROUP BY customer_id), then join to customers. Name, jobs, devices.",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "2eeef3bbdffc45c0cc6cc5901d85b693c1ef225380815159e52614600a50bb46"
+  },
+  {
+    "id": 75,
+    "level": 10,
+    "question": "Number the assets 1, 2, 3... from most valuable to least: show serial and the number, most valuable first.",
+    "hint": "ROW_NUMBER() OVER (ORDER BY value_gbp DESC). Then ORDER BY that too.",
+    "ordered": true,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "a69e786066d697aaee81eea7f1c2722cfba4a4c0b5e094920fc35f57ac1cc3ec"
+  },
+  {
+    "id": 76,
+    "level": 10,
+    "question": "Rank each asset by value_gbp within its own asset_type (1 = most valuable): show asset_type, serial, rank.",
+    "hint": "RANK() OVER (PARTITION BY asset_type ORDER BY value_gbp DESC). PARTITION BY restarts the count per type.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "1b5c236e42ee69a6b9e1fe6e606379581a781e32c6362e831ed5df345016e1a4"
+  },
+  {
+    "id": 77,
+    "level": 10,
+    "question": "Show each job_id and a running total of devices, in start_date order.",
+    "hint": "SUM(devices) OVER (ORDER BY start_date) adds up as it goes. ORDER BY start_date at the end too.",
+    "ordered": true,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "1bbc821d9672a5bce328722179b628ce3f426c04213eaf2860057bd5f106b9e7"
+  },
+  {
+    "id": 78,
+    "level": 10,
+    "question": "Show each serial, its brand, and the total value_gbp of that whole brand next to it (keep every row).",
+    "hint": "SUM(value_gbp) OVER (PARTITION BY brand) adds a total without squashing the rows like GROUP BY would.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "063c5ed8984f05394761cf9b095fffd78aff4777ae40e0713ec45292ef253039"
+  },
+  {
+    "id": 79,
+    "level": 10,
+    "question": "Show each serial and its share of the total value_gbp as a percentage, rounded to 1 decimal place.",
+    "hint": "value_gbp * 100.0 / SUM(value_gbp) OVER () , inside ROUND(..., 1). OVER () with nothing inside means 'all rows'.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "003f7a224074a7ef2c4086841f2973e04e4332ba90e1d6d89c6d130282448a07"
+  },
+  {
+    "id": 80,
+    "level": 10,
+    "question": "Show each job_id, its start_date, and the start_date of the job before it, in start_date order.",
+    "hint": "LAG(start_date) OVER (ORDER BY start_date) looks one row back. The first job gets NULL.",
+    "ordered": true,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "c9096887704abfae2a8fec18d9f296f196ecfc8854e17d92dc4c6dbed91ec0b3"
+  },
+  {
+    "id": 81,
+    "level": 10,
+    "question": "Show each job_id and how many days after the previous job it started, in start_date order.",
+    "hint": "julianday(start_date) - julianday(LAG(start_date) OVER (ORDER BY start_date)).",
+    "ordered": true,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "9a8fc5e641f75ccc790c8523e2da4333fbd4d9db0dfee17caf5c8197d06ecf86"
+  },
+  {
+    "id": 82,
+    "level": 10,
+    "question": "Show the single most valuable asset in each asset_type: asset_type and serial.",
+    "hint": "Number the rows per type with ROW_NUMBER() OVER (PARTITION BY ... ORDER BY ... DESC) in a WITH, then keep row 1.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "8aeafd02699c3a2b9b49f832419cbfd8db4d43a109d6721ca7a4be49cdc8d35e"
+  },
+  {
+    "id": 83,
+    "level": 10,
+    "question": "Show each brand, its total value_gbp, and its DENSE_RANK by total (1 = biggest), biggest first.",
+    "hint": "GROUP BY brand first, then DENSE_RANK() OVER (ORDER BY SUM(value_gbp) DESC).",
+    "ordered": true,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "f10d3668f336e0f272860a0fabd8b9d8540887a30568aaa8a9f9c9684ea38090"
+  },
+  {
+    "id": 84,
+    "level": 10,
+    "question": "Split the assets into 2 halves by value with NTILE: show serial and its half (1 = top half), most valuable first.",
+    "hint": "NTILE(2) OVER (ORDER BY value_gbp DESC).",
+    "ordered": true,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "f14cd51afb984a89bdc2e554af3986d2e5438af6c8a20dca0c9c58d04df1beba"
+  },
+  {
+    "id": 85,
+    "level": 10,
+    "question": "Show each serial with a running count of assets received so far, in received_date order (ties by asset_id).",
+    "hint": "COUNT(*) OVER (ORDER BY received_date, asset_id). Order the results the same way.",
+    "ordered": true,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "22f1074104a88a1c3caf83202ef13f51616222b63a3180bb7ec16c69564d3fe8"
+  },
+  {
+    "id": 86,
+    "level": 10,
+    "question": "For each customer, show their name and the job_id of their job with the most devices.",
+    "hint": "ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY devices DESC) in a WITH, keep rn = 1, join to customers.",
+    "ordered": false,
+    "tables": [
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "e101b31069e4b2397098529a68759e48a7120b55a3a26931c7f2c0161a96a46b"
+  },
+  {
+    "id": 87,
+    "level": 11,
+    "question": "Customer report: show each customer name, how many assets they sent, and their total value_gbp, highest total first.",
+    "hint": "Chain the joins, GROUP BY name, COUNT(*) and SUM, ORDER BY the sum DESC.",
+    "ordered": true,
+    "tables": [
+      "assets",
+      "job_assets",
+      "jobs",
+      "customers"
+    ],
+    "fingerprint": "37fd7d4cd2beca8f16b66ba6ac9d472baf30582cfedebb5a64920486b5c0564f"
+  },
+  {
+    "id": 88,
+    "level": 11,
+    "question": "Which status holds the most value? Show the status and its total value_gbp.",
+    "hint": "GROUP BY status, SUM, ORDER BY DESC, LIMIT 1.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "86cda0fbb4a1e4fb537b6afe7adeb40ab2b8f018f5f3d3a261cef9fb21bb3452"
+  },
+  {
+    "id": 89,
+    "level": 11,
+    "question": "For jobs still in progress, show job_id and how many days they had been running on 30 September 2026.",
+    "hint": "julianday('2026-09-30') - julianday(start_date), only where end_date IS NULL.",
+    "ordered": false,
+    "tables": [
+      "jobs"
+    ],
+    "fingerprint": "43edb07c636c74cf14c53b8b783ee651fdacbe3cb6e6adf5defb8c339fc04202"
+  },
+  {
+    "id": 90,
+    "level": 11,
+    "question": "Data check: show the serial and status of any asset with a value_gbp of 0 or missing.",
+    "hint": "value_gbp = 0 OR value_gbp IS NULL.",
+    "ordered": false,
+    "tables": [
+      "assets"
+    ],
+    "fingerprint": "17d15c8c1ba937b45e8db037c8e891e4eec3cc65f0360d687614a1829b71e259"
   }
 ]

@@ -6,6 +6,8 @@ import check
 import py_check
 from tracks import TRACKS, load_json, save_json, track_from_title, clean_phone_text
 
+os.makedirs("progress", exist_ok=True)  # a fresh copy (someone else's) may have no progress folder yet
+
 INTERVALS = [1, 3, 7]  # days until each review
 
 title = os.environ["ISSUE_TITLE"]

@@ -1,8 +1,16 @@
 # Data practice from my phone (SQL + Python)
 
-A small automation I built to practise SQL and Python every day from my phone, using GitHub Issues as the interface and GitHub Actions to mark my answers.
+A free daily SQL and Python practice tool that runs on GitHub. Two questions arrive each day as GitHub Issues, you answer from your phone, and it marks your answer automatically.
 
-I'm learning from the basics, so this repo is an honest log of that, mistakes included. Every attempt (right or wrong) is recorded in [`progress/log.md`](progress/log.md).
+## Who built this (honestly)
+
+I'm Paul, an IT team lead in the UK learning data skills from the basics. I didn't write this code myself.
+It was built by **Claude (Anthropic's AI)** from my prompts and ideas, as my own study guide: I described what I wanted, made the decisions, and use it every day to train.
+The first SQL-only version was a build-along I did with Claude in November 2026; version 2 (Python track, 180 questions, two a day) was built entirely by Claude in December 2026.
+
+So please don't read this as "Paul can build this". Read it as **a free training tool you can copy and use yourself**. If you're at the early stages like me, set up your own copy (below) and learn alongside it.
+
+Every attempt I make, right or wrong, is logged in [`progress/log.md`](progress/log.md), mistakes included.
 
 ## How it works
 
@@ -21,7 +29,29 @@ I'm learning from the basics, so this repo is an honest log of that, mistakes in
 | Python (P1–90) | Basics, lists, dictionaries and loops, functions, then pandas: loading, exploring, cleaning messy data, groupby, merging, and a stock-take reconciliation |
 
 ### Review queue (spaced repetition)
-Any question I get wrong comes back as a review 1 day, then 3 days, then 7 days after I get it right. Once I've passed all three reviews it counts as learned. Reviews come before new questions, but never two days running while new questions are waiting.
+Any question you get wrong comes back as a review 1 day, then 3 days, then 7 days after you get it right. Once you've passed all three reviews it counts as learned. Reviews come before new questions, but never two days running while new questions are waiting.
+
+
+## Use it yourself
+
+You need a free GitHub account and the GitHub mobile app. No server needed.
+
+1. **Make your own copy:** click **Use this template** at the top of this page, then **Create a new repository** (public or private).
+2. **Clear my progress:** in your copy, delete the files in `progress/` (they're my attempts, not yours). They're recreated on your first answer.
+3. **Let Actions write** (the question labels are created automatically): in your copy go to **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions**, and save.
+4. **Turn on the daily post.** I trigger it from my home server at 1pm, so the workflow has no schedule. Add this under `on:` in `.github/workflows/daily-question.yml` (13:00 UTC; GitHub's scheduler can run late):
+   ```
+   schedule:
+     - cron: "0 13 * * *"
+   ```
+   Or run it by hand any time: **Actions → Daily practice questions → Run workflow**.
+5. **Answer** by replying to the Issue with your SQL, or Python in a code block. Comment `more` on a finished question to get the next one.
+
+### Keep me posted
+
+If you do set this up for yourself, I'd genuinely love to hear how you get on: where you started, what clicked, what you got stuck on. Open an Issue on this repo with a title starting **Progress update** and tell me (it won't interfere with my questions). We're learning the same things, so let's keep each other going.
+
+The expected answers are stored only as hashes, so there are no spoilers in the repo. The private answer key and question generator aren't included.
 
 ## Design choices
 
@@ -55,3 +85,7 @@ Any question I get wrong comes back as a review 1 day, then 3 days, then 7 days 
 python3 check.py 1 "SELECT * FROM assets"
 python3 py_check.py 2 "answer = 1500 / 4"
 ```
+
+## Licence
+
+MIT: free to copy, change and share. See [`LICENSE`](LICENSE).

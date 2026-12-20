@@ -31,5 +31,5 @@ jobs:
           python3 post_question.py ${{ matrix.track }}
           if [ -f title.txt ]; then
             gh label create "$LABEL" --color 1f6feb --force
-            gh issue create --title "$(cat title.txt)" --body-file body.txt --label "$LABEL" --assignee Pm8566
+            gh issue create --title "$(cat title.txt)" --body-file body.txt --label "$LABEL" --assignee "${{ github.repository_owner }}"
           fi

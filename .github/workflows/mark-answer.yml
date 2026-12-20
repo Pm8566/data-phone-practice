@@ -8,16 +8,16 @@ permissions:
   issues: write
   contents: write
 
-concurrency:
-  group: mark-answer
-  cancel-in-progress: false
+# No concurrency group: GitHub cancels queued runs when a third arrives, which would silently drop an answer.
+# Parallel runs are safe instead: each starts from the newest commit, the log merges by appending (.gitattributes),
+# SQL and Python keep separate progress files, and the save step retries.
 
 jobs:
   mark:
     if: >-
       (contains(github.event.issue.labels.*.name, 'sql-question') ||
        contains(github.event.issue.labels.*.name, 'python-question')) &&
-      github.event.comment.user.login == 'Pm8566'
+      github.event.comment.user.login == github.repository_owner
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
@@ -30,6 +30,8 @@ jobs:
       COMMENT_BODY: ${{ github.event.comment.body }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}   # newest commit, not the one from when the comment was posted
 
       - name: Work out what the comment means
         id: route
@@ -56,12 +58,21 @@ jobs:
       - name: Save the attempt
         if: steps.route.outputs.kind == 'answer'
         run: |
-          git config user.name "Pm8566"
-          git config user.email "225933735+Pm8566@users.noreply.github.com"
-          git add progress
-          git commit -m "Answer to issue #$ISSUE_NUMBER: $(cat result.txt)"
-          git pull --rebase
-          git push
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          BRANCH="${{ github.event.repository.default_branch }}"
+          for try in 1 2 3 4 5 6; do
+            git add progress
+            git commit -qm "Answer to issue #$ISSUE_NUMBER: $(cat result.txt)"
+            git pull --rebase -q && git push -q && exit 0
+            # Another answer was saved a moment ago and its progress clashes with this one:
+            # start again from the newest version and re-mark this answer on top of it.
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin "$BRANCH" && git reset -q --hard "origin/$BRANCH"
+            sleep $((RANDOM % 5 + 2))
+            python3 mark.py > /dev/null
+          done
+          exit 1
 
       - name: Close the issue if correct
         if: steps.route.outputs.kind == 'answer'
@@ -84,7 +95,7 @@ jobs:
           fi
           python3 post_question.py "$TRACK" --more
           if [ -f title.txt ]; then
-            NEW_URL="$(gh issue create --title "$(cat title.txt)" --body-file body.txt --label "$LABEL" --assignee Pm8566)"
+            NEW_URL="$(gh issue create --title "$(cat title.txt)" --body-file body.txt --label "$LABEL" --assignee "${{ github.repository_owner }}")"
             gh issue comment "$ISSUE_NUMBER" --body "Here you go: $NEW_URL"
           else
             gh issue comment "$ISSUE_NUMBER" --body "That's every question in this track done! 🎉"

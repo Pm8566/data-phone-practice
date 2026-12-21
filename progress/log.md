@@ -39,3 +39,4 @@
 - 2026-12-20 20:43 | Q10 | CORRECT | 3343 min | `SELECT serial, value_gbp FROM assets ORDER BY value_gbp DESC;`
 - 2026-12-21 19:16 | Q11 | WRONG | 1319 min | `SELECT received_date FROM assets ⏎ ORDER BY received_date ASC;`
 - 2026-12-21 19:17 | P1 | WRONG | 1320 min | `Print("Hello, ITAD")`
+- 2026-12-21 19:18 | Q11 | WRONG | 1321 min | `SELECT received_date FROM assets ⏎ ORDER BY DISTINCT received_date ASC;`

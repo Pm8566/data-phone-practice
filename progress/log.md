@@ -42,3 +42,4 @@
 - 2026-12-21 19:18 | Q11 | WRONG | 1321 min | `SELECT received_date FROM assets ⏎ ORDER BY DISTINCT received_date ASC;`
 - 2026-12-21 19:18 | P1 | CORRECT | 1321 min | `print("Hello, ITAD")`
 - 2026-12-22 19:38 | P1 | CORRECT | 398 min | `print("Hello, ITAD")`
+- 2026-12-22 19:39 | Q11 | CORRECT | 2782 min | `SELECT DISTINCT received_date FROM assets ⏎ ORDER BY received_date ASC;`
